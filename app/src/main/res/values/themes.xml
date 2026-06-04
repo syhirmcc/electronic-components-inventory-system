@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.VacationScheduler" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/electric_blue</item>
+        <item name="colorPrimaryVariant">@color/deep_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/lightning_yellow</item>
+        <item name="colorSecondaryVariant">@color/voltage_orange</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/deep_blue</item>
+
+        <!-- Customize your light theme here -->
+        <item name="colorAccent">@color/circuit_green</item>
+    </style>
+
+    <style name="Theme.VacationScheduler" parent="Base.Theme.VacationScheduler" />
+</resources>

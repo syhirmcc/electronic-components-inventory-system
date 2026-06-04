@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Power Electronics Theme -->
+    <color name="electric_blue">#1E88E5</color>
+    <color name="deep_blue">#0D47A1</color>
+    <color name="lightning_yellow">#FFC107</color>
+    <color name="circuit_green">#43A047</color>
+    <color name="dark_gray">#263238</color>
+    <color name="light_gray">#ECEFF1</color>
+    <color name="voltage_orange">#FF6F00</color>
+</resources>

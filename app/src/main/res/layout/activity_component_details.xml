@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editComponentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Component Name" />
+
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:minHeight="48dp"
+        android:prompt="@string/category_prompt" />
+
+    <EditText
+        android:id="@+id/editInputVoltage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Input Voltage"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editOutputVoltage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Output Voltage"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editMaxCurrent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Max Current"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editPackageType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Package Type"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/editNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

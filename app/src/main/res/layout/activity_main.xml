@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/light_gray">
+
+    <!-- Lightning Bolt Icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡"
+        android:textSize="80sp"
+        android:textColor="@color/lightning_yellow"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Power Electronics"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/electric_blue"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Component Manager"
+        android:textSize="20sp"
+        android:textColor="@color/dark_gray"
+        android:gravity="center"
+        android:paddingBottom="48dp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Projects"
+        android:onClick="enterProjects"
+        android:backgroundTint="@color/electric_blue"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="12dp" />
+
+</LinearLayout>

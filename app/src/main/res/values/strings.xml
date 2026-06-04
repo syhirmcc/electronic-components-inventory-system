@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Component Manager</string>
+    <string name="category_prompt">Select Category</string>
+</resources>
